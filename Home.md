@@ -26,6 +26,6 @@ Theme: Sacrifices must be made
   * Escape from the authorities by sacrificing as little as you can, but you have to throw some of it otherwise the cops will catch up and arrest you.
   * The more merchandise you have, the slower you move, so the quicker the cops get to you.  So it becomes easier as you expend more merchandise, but your score goes down.
 
--superhero/ start as all powerful but need to sacrifice powers as you go to progress
--suicide golems
+* -superhero/ start as all powerful but need to sacrifice powers as you go to progress
+* -suicide golems
 
