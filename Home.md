@@ -27,5 +27,7 @@ Theme: Sacrifices must be made
   * The more merchandise you have, the slower you move, so the quicker the cops get to you.  So it becomes easier as you expend more merchandise, but your score goes down.
 
 * -superhero/ start as all powerful but need to sacrifice powers as you go to progress
-* -suicide golems
+1. * * lose a power after you use it.
+
+* -suicide goblin tower defense
 
