@@ -30,4 +30,5 @@ Theme: Sacrifices must be made
 1. * * lose a power after you use it.
 
 * -suicide goblin tower defense
+*  medieval plague
 
