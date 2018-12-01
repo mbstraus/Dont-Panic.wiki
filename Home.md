@@ -32,3 +32,8 @@ Theme: Sacrifices must be made
 * -suicide goblin tower defense
 *  medieval plague
 * spy game
+
+What can you Sacrifice:
+
+
+
