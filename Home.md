@@ -39,4 +39,8 @@ Theme: Sacrifices must be made
 What can you Sacrifice:
 
 
-
+# Idea
+* Bullet hell game is the core
+* After each round, you do a roulette spin to sacrifice something
+* You can choose not to, but it will make the next round much more difficult
+* Go as long as you can until you lose.
